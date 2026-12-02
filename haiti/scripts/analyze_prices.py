@@ -6,7 +6,8 @@
 2. Decomposition of HTG price changes into the exchange rate and the change in dollar prices.
 3. Exchange-rate pass-through: monthly change in log HTG price on the current and three
    lagged monthly changes in log HTG/USD, separately for imported and domestic staples,
-   with series and calendar-month fixed effects. Standard errors clustered by series.
+   with series and calendar-month fixed effects. Standard errors clustered two ways,
+   by series and by month.
 4. Seasonal profile: average monthly price change by calendar month, net of the exchange rate.
 5. Spatial dispersion: standard deviation of log prices across markets for the same
    commodity and unit, by month.
@@ -31,6 +32,16 @@ from common import DATA, RESULTS
 warnings.filterwarnings("ignore")
 OUT = RESULTS / "price_analysis"
 COLORS = {"imported": "#08519c", "domestic": "#e6550d"}
+
+
+def two_way(d: pd.DataFrame) -> np.ndarray:
+    """Cluster groups for two-way clustering by series and by month.
+
+    The exchange rate and the calendar-month effects are the same for every series in a
+    month, so errors are correlated across series within a month. Clustering by series
+    alone understates the standard errors of these terms by about half.
+    """
+    return np.column_stack([pd.factorize(d["series"])[0], pd.factorize(d["month"])[0]])
 
 
 def load() -> pd.DataFrame:
@@ -118,7 +129,7 @@ def pass_through(p: pd.DataFrame) -> pd.DataFrame:
     for label, sub in [("2005-2024", d), ("2005-2017", d[d["per"] <= pd.Period("2017-12", "M")]),
                        ("2018-2024", d[d["per"] >= pd.Period("2018-01", "M")])]:
         m = smf.ols(f"dlog_htg ~ {terms} + C(series) + C(moy)", sub).fit(
-            cov_type="cluster", cov_kwds={"groups": pd.factorize(sub["series"])[0]})
+            cov_type="cluster", cov_kwds={"groups": two_way(sub)})
         for g, name in [("imp", "imported"), ("dom", "domestic")]:
             names = [f"{g}:dfx{k}" for k in range(4)]
             w = np.zeros(len(m.params))
@@ -157,7 +168,7 @@ def seasonality(p: pd.DataFrame) -> pd.DataFrame:
     rows = []
     for grp, sub in d.groupby("supply_group"):
         m = smf.ols("dlog_htg ~ 0 + C(moy) + dfx0 + dfx1 + dfx2 + dfx3", sub).fit(
-            cov_type="cluster", cov_kwds={"groups": pd.factorize(sub["series"])[0]})
+            cov_type="cluster", cov_kwds={"groups": two_way(sub)})
         eff = m.params.filter(like="C(moy)")
         se = m.bse.filter(like="C(moy)")
         demeaned = eff - eff.mean()

@@ -31,7 +31,7 @@ Longer write-ups: [`docs/DATA_AUDIT.md`](docs/DATA_AUDIT.md) (data quality and m
 
 **Since 2018, staple prices in gourdes have roughly quadrupled.** About half the rise in log terms reflects the depreciation of the gourde. The other half is a real increase: dollar prices roughly doubled, for domestic and imported staples alike.
 
-**Exchange-rate pass-through is fast and broad.** About half of a depreciation reaches retail prices within three months (0.56 for imported staples, 0.49 for domestic), most of it in the same month, and more since 2018.
+**Exchange-rate pass-through is fast and broad.** About half of a depreciation reaches retail prices within three months (0.56 for imported staples, 95% interval 0.43-0.70; 0.49 for domestic, 0.36-0.62), most of it in the same month.
 
 **The data need care.** WFP's dollar prices use a near-fixed exchange rate before 2014. CHIRPS rainfall totals are corrupted at coastal markets, although the z-scores are usable. The WFP and FEWS NET price files draw on the same underlying CNSA and FEWS NET collection, so neither can validate the other.
 
@@ -241,9 +241,9 @@ The month effects form the index, normalized so that the 2018 average equals 100
 
 $$\Delta \log P_{s,t} = \sum_{k=0}^{3} \beta_{g,k}\, \Delta \log E_{t-k} + \mu_s + \delta_{m(t)} + u_{s,t}$$
 
-Here *E* is HTG per USD and *g* the supply group, with separate coefficients for imported and domestic staples in one regression. Only consecutive-month price changes enter. The cumulative pass-through is the sum of the four coefficients, with its standard error from the covariance matrix clustered by series. Estimated for 2005-2024, 2005-2017 and 2018-2024.
+Here *E* is HTG per USD and *g* the supply group, with separate coefficients for imported and domestic staples in one regression. Only consecutive-month price changes enter. The cumulative pass-through is the sum of the four coefficients. Standard errors are clustered two ways, by series and by month, because the exchange rate is common to all series in a month; clustering by series alone understates them by about half. Estimated for 2005-2024, 2005-2017 and 2018-2024.
 
-**Seasonality.** For each group, the monthly change in log price is regressed on twelve calendar-month dummies (no intercept) and the four exchange-rate terms, with standard errors clustered by series. The month effects are demeaned, cumulated into a seasonal profile and centred on zero.
+**Seasonality.** For each group, the monthly change in log price is regressed on twelve calendar-month dummies (no intercept) and the four exchange-rate terms, with standard errors clustered by series and by month. The month effects are demeaned, cumulated into a seasonal profile and centred on zero.
 
 **Dispersion between markets.** For each commodity, unit and month with prices in at least five markets, the standard deviation of log price across markets measures how much prices differ between places. Values are averaged across commodity-units in each group and smoothed with a 12-month rolling mean.
 
@@ -258,6 +258,9 @@ Here *E* is HTG per USD and *g* the supply group, with separate coefficients for
 | `results/v2_model/` | V2 outputs as originally reported, including the uncorrected coefficients, validation, leave-one-market-out results and the exploratory BRH pass-through model |
 
 ## 8. Limitations
+
+Sources of uncertainty in the price data (coverage, gaps, a single underlying collection, local units, multiple exchange rates, insecurity), with references, are set out in [`docs/PRICE_ANALYSIS.md`](docs/PRICE_ANALYSIS.md#uncertainties-in-the-price-data).
+
 
 - Prices are nominal. Dollar prices remove gourde depreciation but include US inflation of about 2-3% a year. No Haitian consumer price index is used.
 - The nine markets are departmental centres; rural and border markets are not represented.
