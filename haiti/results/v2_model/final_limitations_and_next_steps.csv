@@ -1,0 +1,6 @@
+item,status,detail
+CHIRPS rainfall level values,Caution,"Uploaded full CHIRPS panel has negative rainfall_mm_month values for all/most rows, likely from GeoTIFF no-data/scale handling in coastal buffers. V2 uses rainfall_zscore_1981_2010 as a relative anomaly variable, but paper-final rainfall extraction should be QC rerun."
+OSM routing,Not complete,The upload did not include actual road-network OSM routing output. The current final model uses fallback haversine/circuity access covariates as provisional structural controls.
+BRH exchange-rate coverage,Partial but improved,"Uploaded PDFs cover 2022-10 to 2026-06 and are parsed here. This supports post-2022 exploratory exchange-rate pass-through, not full 2005-present macro modeling."
+ACLED coverage,Used,ACLED market-month conflict exposure covers 2018-01 to 2025-06. Main shock model is restricted to this period.
+Sparse commodities,Excluded from main model,Very sparse fruits/vegetables with 1-3 observations are excluded from main regressions but retained in the full panel.

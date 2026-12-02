@@ -1,0 +1,7 @@
+model,term,coef,std_err,t,p_value,stars
+BRH_pass_through_exploratory_HTG_price,"C(commodity_unit)[T.Oil (vegetable, imported) | Gallon]",-1.3308076910836548,0.5771499359947239,-2.305826628551893,0.02112032168170186,*
+BRH_pass_through_exploratory_HTG_price,C(commodity_unit)[T.Wheat flour (imported) | Marmite],-1.5893315048340013,0.5850592719081246,-2.7165307536286405,0.0065970065934397165,**
+BRH_pass_through_exploratory_HTG_price,lag1_log_price_htg,0.7915189457353933,0.020399001422660427,38.801847665745385,0.0,***
+BRH_pass_through_exploratory_HTG_price,log_htg_per_usd,-0.16985680270581494,0.14013146046741204,-1.2121246873418237,0.22546465491586665,
+BRH_pass_through_exploratory_HTG_price,imported_dummy:log_htg_per_usd,0.49654143653928695,0.16924070480680586,2.9339362365933552,0.0033469295820333983,**
+BRH_pass_through_exploratory_HTG_price,domestic_dummy:log_htg_per_usd,0.20486605224186982,0.14795287958332484,1.384670935900861,0.16615311006049394,

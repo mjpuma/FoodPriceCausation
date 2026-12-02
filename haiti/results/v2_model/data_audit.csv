@@ -1,0 +1,6 @@
+component,rows,coverage,markets,status
+WFP prices,16444,2005-01 to 2025-07,12,used
+CHIRPS rainfall,6528,1981-01 to 2026-04,12,used as z-score; rainfall_mm_month has negative values requiring QC
+ACLED conflict,1080,2018-01 to 2025-06,12,used
+OSM access,12,static market-level,12,fallback haversine only; not final road-network routing
+BRH exchange rate,45,2022-10 to 2026-06,national,parsed from uploaded PDFs; used for exploratory pass-through

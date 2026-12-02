@@ -1,0 +1,3 @@
+sample,rho,hc1_se,within_r2,n,series
+"Full sample, 2005-01 to 2024-12",0.988578,0.001763,0.968670,15570,131
+Pre-2019 training sample,0.931218,0.004533,0.868603,10761,128

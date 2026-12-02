@@ -1,0 +1,3 @@
+model,mape_pct,mae_htg,rmse_htg,mean_log_error,n_test,rho_used
+Model A (last price),6.4492,23.2350,58.5805,0.0181,2338,1.0000
+Model B (fitted before 2019),8.2998,29.9027,59.7115,0.0528,2338,0.9312

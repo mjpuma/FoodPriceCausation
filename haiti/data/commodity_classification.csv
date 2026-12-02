@@ -1,0 +1,40 @@
+commodity,unit,commodity_unit,category,commodity_group,imported_dummy,domestic_dummy,mixed_dummy
+Beans (black),Marmite,Beans (black) | Marmite,pulses and nuts,Domestic / regional,0,1,0
+Beans (black),Pound,Beans (black) | Pound,pulses and nuts,Domestic / regional,0,1,0
+Beans (red),Marmite,Beans (red) | Marmite,pulses and nuts,Domestic / regional,0,1,0
+Beans (red),Pound,Beans (red) | Pound,pulses and nuts,Domestic / regional,0,1,0
+Breadfruit,4 pcs,Breadfruit | 4 pcs,vegetables and fruits,Domestic / regional,0,1,0
+Maize meal (local),Marmite,Maize meal (local) | Marmite,cereals and tubers,Domestic / regional,0,1,0
+Plantains,5 pcs,Plantains | 5 pcs,vegetables and fruits,Domestic / regional,0,1,0
+Rice (local),Marmite,Rice (local) | Marmite,cereals and tubers,Domestic / regional,0,1,0
+Rice (local),Pound,Rice (local) | Pound,cereals and tubers,Domestic / regional,0,1,0
+Sorghum,Marmite,Sorghum | Marmite,cereals and tubers,Domestic / regional,0,1,0
+Sorghum,Pound,Sorghum | Pound,cereals and tubers,Domestic / regional,0,1,0
+Yam (yellow),3 pcs,Yam (yellow) | 3 pcs,cereals and tubers,Domestic / regional,0,1,0
+Maize meal (imported),Pound,Maize meal (imported) | Pound,cereals and tubers,Imported / import-sensitive,1,0,0
+"Oil (vegetable, imported)",Gallon,"Oil (vegetable, imported) | Gallon",oil and fats,Imported / import-sensitive,1,0,0
+Pasta,350 G,Pasta | 350 G,cereals and tubers,Imported / import-sensitive,1,0,0
+Rice (imported),Marmite,Rice (imported) | Marmite,cereals and tubers,Imported / import-sensitive,1,0,0
+Rice (imported),Pound,Rice (imported) | Pound,cereals and tubers,Imported / import-sensitive,1,0,0
+Wheat flour (imported),Marmite,Wheat flour (imported) | Marmite,cereals and tubers,Imported / import-sensitive,1,0,0
+Rice (tchako),Marmite,Rice (tchako) | Marmite,cereals and tubers,Mixed / uncertain,0,0,1
+Sugar (white),Marmite,Sugar (white) | Marmite,miscellaneous food,Mixed / uncertain,0,0,1
+Apricots,4 pcs,Apricots | 4 pcs,vegetables and fruits,Sparse / excluded from main model,0,0,0
+Avocados,4 pcs,Avocados | 4 pcs,vegetables and fruits,Sparse / excluded from main model,0,0,0
+Bananas,4 pcs,Bananas | 4 pcs,vegetables and fruits,Sparse / excluded from main model,0,0,0
+Bananas (courriaque),10 pcs,Bananas (courriaque) | 10 pcs,vegetables and fruits,Sparse / excluded from main model,0,0,0
+Cabbage,3 pcs,Cabbage | 3 pcs,vegetables and fruits,Sparse / excluded from main model,0,0,0
+Carrots,4 pcs,Carrots | 4 pcs,vegetables and fruits,Sparse / excluded from main model,0,0,0
+Cherries,Godet,Cherries | Godet,vegetables and fruits,Sparse / excluded from main model,0,0,0
+Coconut,Unit,Coconut | Unit,vegetables and fruits,Sparse / excluded from main model,0,0,0
+Eggplants,3 pcs,Eggplants | 3 pcs,vegetables and fruits,Sparse / excluded from main model,0,0,0
+Groundnuts,Marmite,Groundnuts | Marmite,pulses and nuts,Sparse / excluded from main model,0,0,0
+Lianne panier,Packet,Lianne panier | Packet,vegetables and fruits,Sparse / excluded from main model,0,0,0
+Mangoes,Dozen,Mangoes | Dozen,vegetables and fruits,Sparse / excluded from main model,0,0,0
+Okra,10 pcs,Okra | 10 pcs,vegetables and fruits,Sparse / excluded from main model,0,0,0
+Oranges,Dozen,Oranges | Dozen,vegetables and fruits,Sparse / excluded from main model,0,0,0
+Pigeon peas,Marmite,Pigeon peas | Marmite,pulses and nuts,Sparse / excluded from main model,0,0,0
+Pineapples,3 pcs,Pineapples | 3 pcs,vegetables and fruits,Sparse / excluded from main model,0,0,0
+Pomegranates,Packet,Pomegranates | Packet,vegetables and fruits,Sparse / excluded from main model,0,0,0
+Soursop,Unit,Soursop | Unit,vegetables and fruits,Sparse / excluded from main model,0,0,0
+Watercress,Packet,Watercress | Packet,vegetables and fruits,Sparse / excluded from main model,0,0,0

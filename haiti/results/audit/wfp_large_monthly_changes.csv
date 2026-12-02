@@ -1,0 +1,59 @@
+market,commodity,unit,month,price,dlog
+Cap-Haitien,Beans (black),Marmite,2017-05,390.0,0.5389965007326873
+Cap-Haitien,Beans (black),Pound,2011-05,45.0,0.5877866649021191
+Cap-Haitien,Beans (red),Marmite,2020-10,373.3,-0.7135641697661086
+Cap-Haitien,Maize meal (imported),Pound,2018-05,32.0,-0.5846567718931914
+Cap-Haitien,"Oil (vegetable, imported)",Gallon,2021-08,1280.4,0.5348546015653524
+Cap-Haitien,Rice (local),Marmite,2023-01,1500.0,0.5108256237659905
+Cap-Haitien,Rice (local),Pound,2010-02,40.0,0.6111064702237359
+Cap-Haitien,Sorghum,Marmite,2017-02,240.0,0.6848483777452499
+Cap-Haitien,Wheat flour (imported),Marmite,2020-04,348.0,0.505094949057006
+Cap-Haitien,Wheat flour (imported),Marmite,2024-05,450.0,-0.5108256237659905
+Cayes,Maize meal (local),Marmite,2016-10,88.0,0.5653138090500609
+Cayes,Maize meal (local),Marmite,2017-01,141.0,0.5299192825815702
+Cayes,Maize meal (local),Marmite,2017-07,60.0,-0.5108256237659914
+Cayes,Maize meal (local),Marmite,2022-04,412.5,0.520977995230008
+Cayes,Maize meal (local),Marmite,2022-06,237.5,-0.5212969236332858
+Cayes,Maize meal (local),Marmite,2022-09,450.0,0.7741162430936122
+Cayes,"Oil (vegetable, imported)",Gallon,2021-08,1556.0,0.5066569468937709
+Cayes,Pasta,350 G,2020-10,25.0,-0.5423242908253618
+Cayes,Rice (imported),Pound,2022-01,31.25,-0.6931471805599454
+Cayes,Rice (imported),Pound,2022-03,58.33,0.6929757568859163
+Cayes,Rice (local),Pound,2005-04,32.5,0.5473832194997881
+Cayes,Rice (local),Pound,2005-06,12.0,-0.6763400622435642
+Cayes,Rice (local),Pound,2007-08,30.3,0.7030975114131133
+Cayes,Sorghum,Pound,2009-02,11.04,-0.5296687115674708
+Cayes,Sorghum,Pound,2016-01,17.92,-0.522255587851796
+Cayes,Wheat flour (imported),Marmite,2006-02,85.0,0.5306282510621707
+Cayes,Wheat flour (imported),Marmite,2024-06,400.0,-0.5306282510621703
+Gonaives,Maize meal (local),Marmite,2008-04,90.0,0.9444616088408515
+Gonaives,Maize meal (local),Marmite,2010-10,42.5,-0.6007738604289301
+Gonaives,Wheat flour (imported),Marmite,2008-04,120.0,0.5389965007326865
+Hinche,Maize meal (imported),Pound,2016-01,16.67,-0.5595300871169271
+Hinche,Maize meal (imported),Pound,2021-08,33.33,-0.553985118226771
+Hinche,"Oil (vegetable, imported)",Gallon,2021-08,1556.0,0.6046373552539741
+Hinche,Sorghum,Marmite,2017-10,183.2,0.7107687819097652
+Hinche,Sorghum,Pound,2016-01,15.0,-0.6650905827774198
+Jacmel,Beans (red),Marmite,2016-08,372.0,0.5482558261454837
+Jacmel,"Oil (vegetable, imported)",Gallon,2021-08,1428.2,0.5588983587507794
+Jacmel,Rice (local),Marmite,2018-04,315.0,0.7419373447293776
+Jacmel,Rice (tchako),Marmite,2020-07,510.0,0.6359887667199962
+Jeremie,Maize meal (local),Marmite,2006-10,37.8,-0.502857454116814
+Jeremie,Maize meal (local),Marmite,2020-04,250.0,0.5108256237659905
+Jeremie,Maize meal (local),Marmite,2020-12,122.5,-0.6569911542080806
+Jeremie,Maize meal (local),Marmite,2022-12,205.0,-0.5491078103370075
+Jeremie,Maize meal (local),Marmite,2023-09,211.3,-0.5272540617786889
+Jeremie,"Oil (vegetable, imported)",Gallon,2021-08,1469.0,0.5281059072777827
+Jeremie,Sorghum,Marmite,2024-06,863.8,0.5401548467442865
+Jeremie,Wheat flour (imported),Marmite,2007-11,132.25,0.8593423800032589
+Jeremie,Wheat flour (imported),Marmite,2020-10,120.0,-0.5476395968887076
+Ouanaminthe,Beans (red),Pound,2011-11,52.5,0.5876723857179482
+Ouanaminthe,"Oil (vegetable, imported)",Gallon,2021-08,1340.4,0.5478603265098085
+Ouanaminthe,Wheat flour (imported),Marmite,2015-03,90.0,-0.5753641449035616
+Port-au-Prince,Maize meal (imported),Pound,2021-08,33.33,-0.5188937984155015
+Port-au-Prince,Pasta,350 G,2020-10,26.3,-0.6181613736753828
+Port-au-Prince,Sorghum,Marmite,2017-02,235.0,0.6312717768418574
+Port-de-Paix,"Oil (vegetable, imported)",Gallon,2022-06,2350.0,0.6617309843265664
+Port-de-Paix,"Oil (vegetable, imported)",Gallon,2022-07,1400.0,-0.5179430915348551
+Port-de-Paix,"Oil (vegetable, imported)",Gallon,2024-03,1000.0,-0.5596157879354227
+Port-de-Paix,"Oil (vegetable, imported)",Gallon,2024-04,1750.0,0.5596157879354227

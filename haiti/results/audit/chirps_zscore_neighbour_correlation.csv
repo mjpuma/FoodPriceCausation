@@ -1,0 +1,8 @@
+market,neighbour,affected,corr_z
+Jacmel,Port-au-Prince,True,0.913
+Cap-Haitien,Ouanaminthe,True,0.861
+Cap-Haitien,Port-de-Paix,True,0.799
+Jeremie,Cayes,True,0.848
+Gonaives,Port-de-Paix,True,0.834
+Hinche,Ouanaminthe,False,0.777
+Cayes,Port-au-Prince,False,0.671
