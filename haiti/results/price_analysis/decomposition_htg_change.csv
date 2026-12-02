@@ -1,0 +1,9 @@
+from_year,to_year,supply_group,htg_price_change_pct,usd_price_change_pct,htg_per_usd_change_pct,share_of_log_htg_change_from_exchange_rate
+2005,2017,domestic,121.206,30.463,69.336,0.663
+2005,2017,imported,93.156,13.920,69.336,0.800
+2017,2024,domestic,321.354,105.934,104.486,0.497
+2017,2024,imported,339.642,114.872,104.486,0.483
+2018,2024,domestic,271.547,90.379,94.665,0.508
+2018,2024,imported,311.189,110.691,94.665,0.471
+2005,2024,domestic,832.060,168.669,246.268,0.556
+2005,2024,imported,749.192,144.782,246.268,0.581
