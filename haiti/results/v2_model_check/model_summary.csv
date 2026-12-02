@@ -1,0 +1,9 @@
+version,model,nobs,r2,aic,rmse_log_in_sample
+original,M0_FE_baseline,6336,0.876329,3552.843178,0.318613
+original,M1_lagged_price,6336,0.983209,-9096.776880,0.117400
+original,M2_climate_conflict_access,6336,0.983611,-9242.262694,0.115987
+original,M3_mechanism_interactions,6336,0.983620,-9239.630574,0.115956
+corrected,M0_FE_baseline,5740,0.877215,3244.617326,0.319162
+corrected,M1_lagged_price,5740,0.986078,-9249.128024,0.107471
+corrected,M2_climate_conflict,5740,0.986384,-9368.781448,0.106282
+corrected,M3_mechanism_interactions,5740,0.986392,-9366.066571,0.106252

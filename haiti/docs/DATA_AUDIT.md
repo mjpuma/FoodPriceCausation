@@ -1,6 +1,6 @@
 # Haiti food prices: data audit
 
-Audit of the inputs used in the Haiti food price work, run with `haiti/scripts/audit.py` (tables in `haiti/results/audit/`) and `haiti/scripts/model_ab.py` (tables in `haiti/results/persistence/`). Figures below come from those scripts.
+Audit of the inputs and models used in the Haiti food price work, run with `haiti/scripts/audit.py` (tables in `haiti/results/audit/`), `haiti/scripts/model_ab.py` (`haiti/results/persistence/`) and `haiti/scripts/v2_model_check.py` (`haiti/results/v2_model_check/`). Figures below come from those scripts.
 
 ## Summary
 
@@ -51,6 +51,30 @@ These are not independent sources. Where both report the same market, commodity 
 | Model B holdout, 2019-2021 | MAPE 8.09%, MAE 29.18 HTG | MAPE 8.30%, MAE 29.90 HTG |
 
 The small gap for Model B probably reflects how series first observed after 2018 were handled in the original test. The direction and size of the result are unchanged: Model B under-predicts by about 5% in log terms because its pre-2019 rho is too low for the crisis years.
+
+## Errors in the V2 shock model
+
+`haiti/scripts/v2_model_check.py` reproduces the reported V2 models exactly (same N, R-squared and AIC) and then tests the specification. Three errors and one classification problem were found. Results are in `results/v2_model_check/`.
+
+1. **Travel time is not identified.** `log_travel_time_to_nearest_port_hours` takes a single value per market, and the models also include market fixed effects. The design matrix has 39 columns but rank 38. The reported coefficient (-0.0074, p < 0.001) is an arbitrary split between the travel-time term and the market effects and should not be reported.
+2. **The "one-month" lag is often not one month.** `lag1_log_price_usd` is the previous observation in the series, not the previous month. In 482 of 6,336 rows (7.6%) it comes from 2 to 43 months earlier.
+3. **One bad dollar price enters the sample twice.** Jeremie red beans, April 2023, has `usdprice` = 1.0, so `log_price_usd` = 0 for that month and the lagged value for May 2023.
+4. **Two imported foods are classed as mixed.** Tchako rice, an imported brand, and white sugar, which is mostly imported, are labelled "Mixed / uncertain", although the first-stage supply mapping scores both as import-dependent. The new price panel classes them as imported.
+
+**Corrected re-estimation.** Dollar prices are recomputed from gourde prices with a consistent monthly rate, only true one-month transitions are kept (5,740 rows), and travel time is dropped where market fixed effects are present.
+
+| Test, 2022-2024 (trained on 2018-2021) | Original MAPE | Corrected MAPE | Corrected mean log error |
+| --- | --- | --- | --- |
+| Model A, last month's price | 7.47% | 7.04% | +0.011 |
+| M1, lagged price with fixed effects | 9.08% | 8.52% | +0.051 |
+| M2, plus rainfall and conflict | 8.87% | 8.39% | +0.045 |
+| M3, plus interactions | 8.89% | 8.39% | +0.044 |
+
+The V2 results were never compared with Model A, and Model A beats every V2 model in both versions. The V2 models under-predict 2022-2024 prices by about 4-5%, the same stale mean reversion found in Model B. Adding rainfall and conflict still improves on M1, by about 0.1 percentage points.
+
+Of the driver coefficients, conflict over the previous three months remains positive and robust (0.022, p < 0.001 with errors clustered by market). Same-month conflict is no longer significant (0.005, p = 0.18 clustered by market), and none of the interaction terms is. Lagged rainfall anomalies are negative and the three-month rainfall mean positive; these two terms are strongly correlated, so their signs should not be read separately. In the leave-one-market-out test, where travel time can be identified because market effects are removed, the driver model does not beat Model A in any market (ties in Cap-Haitien and Port-de-Paix).
+
+These corrections do not overturn the main finding that prices are highly persistent, but they do change one conclusion: so far, the external drivers help explain price movements, not forecast them better than last month's price.
 
 ## What is not in this repository
 

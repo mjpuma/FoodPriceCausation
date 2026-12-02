@@ -1,0 +1,11 @@
+version,model,train_n,test_n,test_rmse_log,test_mae_log,test_mape_pct,test_mean_log_error
+original,A_last_price,3773,2563,0.133583,0.073482,7.468998,0.011107
+original,M0_FE_baseline,3773,2563,0.531258,0.467945,35.719497,0.456003
+original,M1_lagged_price,3773,2563,0.141490,0.093202,9.076928,0.052377
+original,M2_climate_conflict_access,3773,2563,0.138611,0.090432,8.874875,0.044297
+original,M3_mechanism_interactions,3773,2563,0.138704,0.090616,8.890159,0.044456
+corrected,A_last_price,3302,2438,0.115763,0.070935,7.043932,0.010884
+corrected,M0_FE_baseline,3302,2438,0.532455,0.467620,35.487371,0.456294
+corrected,M1_lagged_price,3302,2438,0.125632,0.089078,8.520131,0.051393
+corrected,M2_climate_conflict,3302,2438,0.123439,0.087188,8.389251,0.044467
+corrected,M3_mechanism_interactions,3302,2438,0.123480,0.087229,8.392859,0.044382

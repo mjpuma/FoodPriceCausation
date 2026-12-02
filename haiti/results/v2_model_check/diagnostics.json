@@ -1,0 +1,28 @@
+{
+  "rows": 6336,
+  "travel_time_distinct_values_within_market_max": 1,
+  "M2_design_rank": 38,
+  "M2_design_columns": 39,
+  "rows_with_lag_from_gap_over_1_month": 482,
+  "lag_gap_distribution": {
+    "1": 5740,
+    "2": 417,
+    "3": 11,
+    "4": 18,
+    "5": 2,
+    "6": 3,
+    "7": 8,
+    "8": 4,
+    "9": 2,
+    "10": 1,
+    "12": 1,
+    "13": 8,
+    "14": 1,
+    "15": 1,
+    "17": 2,
+    "19": 2,
+    "43": 1
+  },
+  "rows_with_log_price_usd_equal_0": 7,
+  "rows_with_lag_equal_0": 4
+}
